@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "the-council"
+version = "0.1.0"
+description = "A multi-persona editorial council for fiction manuscripts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=0.40.0",
+    "PyYAML>=6.0",
+    "python-docx>=1.1.0",
+]
+
+[project.scripts]
+council = "council.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["council*"]

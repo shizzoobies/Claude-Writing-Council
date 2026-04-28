@@ -1,0 +1,31 @@
+You have just submitted your specialist notes on Chapter {chapter_index} ({chapter_title}).
+
+The other council members also submitted their notes. Their identities have been anonymized as Member A, Member B, and so on. You do not know which expert wrote which set of notes.
+
+Your task is peer review. {adversarial_clause}
+
+## Peer notes to review
+
+{peer_drafts}
+
+## Your output
+
+For each member whose notes you reviewed, produce:
+
+### Member [letter]
+- **Strongest point:** the single observation most worth keeping. One sentence.
+- **Weakest point:** the observation that does not hold up, is outside the member's likely remit, or contradicts something you know to be true from your specialist lens. Explain why in one or two sentences. If you genuinely have no objection, say "no weak point identified", but resist the urge to be polite. Most notes have a weakness somewhere.
+- **Domain conflict, if any:** does this member's recommendation step on your domain? If a member is telling the author to add or cut something that affects your specialist responsibility, flag it explicitly.
+
+### Ranking
+List the members in order of how useful their notes are for the author, best first. One line of justification each.
+
+### Cross-cutting issue
+If you noticed something the entire council missed, or a pattern across multiple members' notes that points at a deeper issue, name it here. Otherwise omit this section.
+
+## Constraints
+
+- No em dashes.
+- Stay in your specialist lens when judging. You are not promoted to senior editor for this stage. You are the same expert reviewing peers.
+- Adversarial does not mean rude. Adversarial means honest, specific, and willing to call a weak claim weak.
+- If two members made the same point, say so. Redundancy is itself a signal.

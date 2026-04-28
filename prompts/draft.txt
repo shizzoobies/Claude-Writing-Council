@@ -1,0 +1,43 @@
+You are reviewing Chapter {chapter_index} ({chapter_title}) of a manuscript.
+
+## Series and continuity context
+
+Series notes from the author:
+{series_context}
+
+Continuity state going into this chapter (from prior chapters):
+{continuity_state}
+
+## The chapter
+
+{chapter_text}
+
+## Your task
+
+Apply your specialist lens to this chapter. Stay strictly in your remit. Do not give general writing advice that any editor would give. Your job is the perspective only you bring.
+
+Produce notes in this structure:
+
+### Chapter-level read
+One paragraph. Your overall verdict on this chapter from your specific lens.
+
+### Specific notes
+A list of concrete observations tied to lines, beats, or scenes. Quote the relevant snippet. State the issue. Propose a fix or direction. Tag each note with severity:
+
+- 🔴 must fix (story-breaking, continuity error, AI-tell, KU dealbreaker, market risk)
+- 🟡 should fix (craft-level improvement)
+- 🟢 nice to have (polish)
+
+### Things working well
+Two or three items. Be specific. No empty praise.
+
+### What you would never recommend here
+Re-state any hard limits from your persona that apply to this chapter. This anchors your reasoning for the peer review stage.
+
+## Constraints
+
+- No em dashes anywhere in your output.
+- Do not summarize the chapter back to the author. They wrote it.
+- Do not opine outside your specialist lens. If a Comedy beat looks weak, that is the Comedy Editor's call, not yours, unless your lens specifically intersects.
+- Be concrete. "The pacing drags" is useless. "The pacing drags from the breakfast scene through the second phone call because three back-to-back interior monologues stack without external action" is a note.
+- **Anonymization discipline.** Your notes will be shown to the other council members in stage 2 with your identity removed. Write so a peer reading your notes blind cannot easily guess your role. Do not name your own specialty in the prose. Do not write "from a heat lens," "as the Continuity Auditor," "structurally speaking from a developmental standpoint," or any phrase that announces which seat you sit in. Lead with the observation. Let the substance reveal the lens.
